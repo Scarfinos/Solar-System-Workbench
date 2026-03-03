@@ -9,6 +9,7 @@ public class AppBootstrapper : MonoBehaviour
 
     TimeModel timeModel;
     PlanetSystemController controller;
+    public TimeController timeController;
 
     void Start()
     {
@@ -23,6 +24,8 @@ public class AppBootstrapper : MonoBehaviour
             ephemeris,
             planets
         );
+
+        timeController.Init(timeModel);
 
         timeModel.SetTime(DateTime.Now);
     }

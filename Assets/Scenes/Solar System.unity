@@ -370,6 +370,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbcff5d4fea0a4440b02e707ca51d8ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlanetView
+--- !u!1 &1647153807 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 230334466246016748, guid: f929b2b4991f41b40910d3c9bce804ef, type: 3}
+  m_PrefabInstance: {fileID: 8966515949060672301}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1647153810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1647153807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f0ccb404fed9fe4086ee7edd7e5328b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimeController
+  secondsPerDay: 100
 --- !u!1 &1721879990
 GameObject:
   m_ObjectHideFlags: 0
@@ -1387,6 +1405,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5202708637149578244, guid: f929b2b4991f41b40910d3c9bce804ef, type: 3}
+      propertyPath: timeController
+      value: 
+      objectReference: {fileID: 1647153810}
+    - target: {fileID: 5202708637149578244, guid: f929b2b4991f41b40910d3c9bce804ef, type: 3}
       propertyPath: planets.Array.size
       value: 8
       objectReference: {fileID: 0}
@@ -1425,7 +1447,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 230334466246016748, guid: f929b2b4991f41b40910d3c9bce804ef, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1647153810}
   m_SourcePrefab: {fileID: 100100000, guid: f929b2b4991f41b40910d3c9bce804ef, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
