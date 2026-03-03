@@ -1,0 +1,10 @@
+# ninja log v5
+42	4434	7942302683918549	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	27a8c35d6d2fa9ad
+88	4468	7942302684248552	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	c48bfe972abbc0e0
+74	4498	7942302684459089	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	99f021186a5ee45f
+27	4502	7942302684529086	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e80ab010143c1a8a
+0	4541	7942302684964828	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	a2c5deebff954c90
+57	4770	7942302687205229	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	dc82ae311ed5c049
+14	4807	7942302687685238	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	2555fcd2105c6551
+118	4899	7942302688521029	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	1e07f7c0836f345e
+4900	5194	7942302691593053	C:/Users/Augustin/OneDrive/Desktop/Cours/RVRA/Solar System Workbench/Solar System Workbench/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/544g1k1t/obj/arm64-v8a/libgame.so	e6be4e503fcfa94b

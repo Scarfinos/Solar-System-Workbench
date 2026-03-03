@@ -1,0 +1,2 @@
+C:\Users\Augustin\OneDrive\Desktop\Cours\RVRA\Solar System Workbench\Solar System Workbench\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\Augustin\OneDrive\Desktop\Cours\RVRA\Solar System Workbench\Solar System Workbench\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
