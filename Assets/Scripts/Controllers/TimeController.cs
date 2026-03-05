@@ -19,7 +19,7 @@ public class TimeController : MonoBehaviour
     {
         if (!model.IsPlaying) return;
 
-        current = current.AddDays(Time.deltaTime * secondsPerDay);
+        current = current.AddDays(Time.deltaTime * secondsPerDay * model.TimeScale);
         model.SetTime(current);
     }
 }

@@ -7,8 +7,11 @@ public class AppBootstrapper : MonoBehaviour
 
     public PlanetView[] planets;
 
+    public UIWorldSpaceDateView dateView;
+
     TimeModel timeModel;
     PlanetSystemController controller;
+    UIWorldSpaceDateController dateController;
     public TimeController timeController;
 
     void Start()
@@ -24,6 +27,8 @@ public class AppBootstrapper : MonoBehaviour
             ephemeris,
             planets
         );
+
+        dateController = new UIWorldSpaceDateController(timeModel, dateView);
 
         timeController.Init(timeModel);
 
