@@ -22,7 +22,7 @@ public class PlanetSystemController
 
     void UpdatePlanets(DateTime time)
     {
-        Debug.Log("[TIME] Updating planets " + time);
+        //Debug.Log("[TIME] Updating planets " + time);
 
         foreach (var planet in planets)
         {

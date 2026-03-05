@@ -8,4 +8,14 @@ public class PlanetView : MonoBehaviour
     {
         transform.localPosition = pos;
     }
+
+    public Vector3 GetPosition()
+    {
+        return transform.position;
+    }
+
+    public PlanetData.Planet GetPlanet()
+    {
+        return planet;
+    }
 }
